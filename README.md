@@ -1,6 +1,6 @@
 # Hey there, I'm Adrián! 👋
 
-I'm a Software Engineer, **B.S. in Artificial Intelligence & Software Quality** graduate from **Universidad Panamericana** (Aug 2021 – Dec 2026, GPA 3.75/4.0), and a **two-time ICPC World Finals qualifier**.
+I'm a Software Engineer, **B.S. in Artificial Intelligence & Software Quality** graduate from **Universidad Panamericana**, and a **two-time ICPC World Finals qualifier**.
 
 I spend my time building backend services, cloud infrastructure, and applied AI tools and when I'm not shipping code, I'm usually designing tricky algorithmic problems, testing Codeforces rounds, mentoring competitive programmers, or hunting down the next hard engineering problem to solve.
 
